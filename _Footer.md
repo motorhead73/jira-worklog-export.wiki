@@ -1,0 +1,1 @@
+https://github.com/motorhead73/jira-worklog-export.wiki.git
